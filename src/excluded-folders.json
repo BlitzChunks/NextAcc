@@ -1,0 +1,21 @@
+{
+  "description": "Folder names the game-folder sharing scan skips at any depth, without entering them (case-insensitive, exact name). Edit here, then run NextAcc/build.ps1: it builds NextAcc.exe (embedded) and copies the list into Share-Inventory.ps1.",
+  "folders": [
+    "ucgen-srv",
+    "Download",
+    "Program",
+    "Program Files",
+    "Torrent",
+    "CCBOOT",
+    "driver",
+    "drivers",
+    "Desktop",
+    "SDI",
+    "ProjectX",
+    "Mac e Aktar",
+    "Flash",
+    "Programlar",
+    "TOOLS",
+    "DISKLESS PROG"
+  ]
+}
