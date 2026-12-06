@@ -1,0 +1,62 @@
+NextAcc Source-Available License
+Copyright (c) 2026 BlitzChunks. All rights reserved except as stated below.
+
+The Turkish text follows the English text. Both versions have the same meaning.
+
+ENGLISH
+
+1. Free of charge. NextAcc and its source code are provided free of charge. No one may sell
+   them or charge a fee for them.
+
+2. You may:
+   a. use NextAcc, for personal use and in a business such as an internet cafe or esports venue;
+   b. read and study the source code;
+   c. build the source code and change it for your own use on your own computers.
+
+3. You may not:
+   a. distribute a modified version of NextAcc or of its source code, in whole or in part;
+   b. include or bundle NextAcc, or any part of its source code, in another program, package,
+      installer or distribution;
+   c. sell, rent or sublicense NextAcc or its source code;
+   d. remove or change this license or the copyright notice.
+
+4. You may share unmodified copies of the official release or of this repository free of
+   charge, provided this license is included.
+
+5. Third-party components (for example the DLL files the program uses) are not covered by this
+   license and keep their own terms.
+
+6. NO WARRANTY. NextAcc is provided "as is", without warranty of any kind. The author is not
+   liable for any damage or loss arising from its use.
+
+This is not an open-source license as defined by the Open Source Initiative; it is a
+source-available license.
+
+TÜRKÇE
+
+1. Ücretsizdir. NextAcc ve kaynak kodu ücretsiz olarak sunulur. Hiç kimse bunları satamaz veya
+   bunlar için ücret alamaz.
+
+2. Şunları yapabilirsiniz:
+   a. NextAcc'i kişisel olarak ve internet kafe, e-spor salonu gibi işletmelerde kullanmak;
+   b. kaynak kodunu okumak ve incelemek;
+   c. kaynak kodunu derlemek ve kendi bilgisayarlarınızda kendi kullanımınız için değiştirmek.
+
+3. Şunları yapamazsınız:
+   a. NextAcc'in veya kaynak kodunun değiştirilmiş bir sürümünü, tamamen veya kısmen dağıtmak;
+   b. NextAcc'i veya kaynak kodunun herhangi bir bölümünü başka bir programa, pakete, kurulum
+      dosyasına veya dağıtıma eklemek (bundle);
+   c. NextAcc'i veya kaynak kodunu satmak, kiralamak veya alt lisanslamak;
+   d. bu lisansı veya telif hakkı bildirimini kaldırmak ya da değiştirmek.
+
+4. Resmî sürümün veya bu deponun değiştirilmemiş kopyalarını, bu lisansla birlikte olmak
+   şartıyla ücretsiz paylaşabilirsiniz.
+
+5. Üçüncü taraf bileşenler (örneğin programın kullandığı DLL dosyaları) bu lisansın kapsamında
+   değildir ve kendi koşullarına tabidir.
+
+6. GARANTİ YOKTUR. NextAcc "olduğu gibi", hiçbir garanti olmaksızın sunulur. Kullanımından
+   doğan hiçbir zarar veya kayıptan yazar sorumlu değildir.
+
+Bu lisans, Open Source Initiative tanımına göre bir açık kaynak lisansı değildir; kaynak kodu
+görülebilir (source-available) bir lisanstır.
